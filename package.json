@@ -1,0 +1,8 @@
+{
+    "name": "framer-notion-sync",
+    "private": true,
+    "type": "module",
+    "dependencies": {
+        "framer-api": "latest"
+    }
+}
