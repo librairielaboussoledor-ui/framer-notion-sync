@@ -1,0 +1,48 @@
+name: Sync Notion to Framer
+
+on:
+    schedule:
+        - cron: "*/15 * * * *" # synchro toutes les 15 minutes
+        - cron: "0 3 * * 1" # tâche de maintenance hebdomadaire (lundi 3h UTC)
+    workflow_dispatch:
+        inputs:
+            dry_run:
+                description: "Mode test (ne rien écrire ni publier)"
+                type: boolean
+                default: true
+
+jobs:
+    sync:
+        # Les exécutions automatiques ne démarrent que quand la variable AUTO_SYNC vaut "true".
+        if: github.event_name == 'workflow_dispatch' || (github.event.schedule == '*/15 * * * *' && vars.AUTO_SYNC == 'true')
+        runs-on: ubuntu-latest
+        concurrency: framer-sync
+        steps:
+            - uses: actions/checkout@v4
+            - uses: actions/setup-node@v4
+              with:
+                  node-version: 22
+            - run: npm install
+            - run: node sync.mjs
+              env:
+                  NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+                  NOTION_DATABASE_ID: ${{ secrets.NOTION_DATABASE_ID }}
+                  FRAMER_API_KEY: ${{ secrets.FRAMER_API_KEY }}
+                  FRAMER_PROJECT_URL: ${{ secrets.FRAMER_PROJECT_URL }}
+                  DRY_RUN: ${{ inputs.dry_run == true && 'true' || 'false' }}
+
+    keepalive:
+        # Évite que GitHub désactive les tâches planifiées d'un dépôt public inactif.
+        if: github.event.schedule == '0 3 * * 1'
+        runs-on: ubuntu-latest
+        permissions:
+            contents: write
+        steps:
+            - uses: actions/checkout@v4
+            - run: |
+                  date -u > .keepalive
+                  git config user.name "github-actions"
+                  git config user.email "github-actions@users.noreply.github.com"
+                  git add .keepalive
+                  git commit -m "keepalive"
+                  git push
