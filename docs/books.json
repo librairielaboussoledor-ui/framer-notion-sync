@@ -1,0 +1,49 @@
+{
+  "books": [
+    {
+      "id": "la-sixieme-faction",
+      "title": "La Sixième Faction",
+      "subtitle": "Tome 01",
+      "summary": "Beatrice Prior a 16 ans et doit choisir sa faction. Dans une autre vie, un autre monde, elle aurait peut-être osé quitter sa famille Altruiste pour rejoindre les Audacieux.Mais pendant la cérémonie, un événement dramatique fait tout voler en éclats. Rien ne sera plus jamais comme avant.La décision qu'elle prend alors la plonge au cœur d'une rébellion dont elle ne soupçonnait pas l'existence ; sur la route d'un garçon aussi mystérieux que son nom, Quatre, qui cache autant de secrets qu'elle.Doit-elle lui faire confiance ? Chaque choix de Tris peut faire basculer son futur... et celui de la société tout entière.",
+      "link": null,
+      "order": 1,
+      "image": "images/la-sixieme-faction-3e9d57bf46.jpg"
+    },
+    {
+      "id": "un-noel-sur-la-lune",
+      "title": "Un Noël sur la lune",
+      "subtitle": "Roman de l'avent",
+      "summary": "Pour Noël, tu pourras monter à bord de ton rêve... Le premier roman de l'avent de Mathias Malzieu ! Cheveux plus roux qu'un automne au Canada, yeux plus verts que le gazon de Wimbledon et visage d'oeuf mimosa saupoudré de paprika, Gaston cache le plus incroyable de tous les secrets.Et entre un clair de terre, une rivière de feu, une pluie de larmes glacées et mille rencontres aussi fabuleuses qu'inquiétantes, il pourrait bien embarquer pour le plus surprenant des voyages…",
+      "link": null,
+      "order": 2,
+      "image": "images/un-noel-sur-la-lune-da78ecbdbc.jpg"
+    },
+    {
+      "id": "brume",
+      "title": "Brume",
+      "subtitle": "Tome 05: La Cité d'Ys",
+      "summary": "Brume pensait avoir déjà affronté le pire. Raté. La barrière magique de Naïa qui protégeait le village vient de céder, libérant une horde de monstres baveux dans les rues. Mais pour Brume, le plus grave est ailleurs : Hubert a disparu ! Pour le retrouver et sauver le village, Brume n’a qu’une solution : réactiver une magie ancienne. Problème : la formule est beaucoup trop dangereuse pour une apprentie sorcière. Même Drouk hésite à s’en mêler. Et comme si ça ne suffisait pas, il manque un ingrédient rare que l’on trouve uniquement dans la mystérieuse Cité d’Ys, engloutie sous l’océan.\n\nEntre créatures légendaires, secrets enfouis et révélations inattendues, Brume, Hugo et Hubert vont devoir plonger au cœur de leur aventure la plus périlleuse. Certaines magies protègent les villages. D’autres réveillent les souvenirs…\n\nDans ce cinquième tome, Jérôme Pélissier et Carine Hinder entraînent Brume dans les profondeurs d’un mystère englouti. Entre monstres affamés, secrets de famille et magie oubliée, la série poursuit son enchantement avec humour, émotion et mystère.\n\nUn album riche en émotions où l’on découvre que certaines formules ne se trouvent pas dans les grimoires mais dans le courage, l’amitié et les souvenirs enfouis.",
+      "link": null,
+      "order": 3,
+      "image": "images/brume-bf633aaae5.jpg"
+    },
+    {
+      "id": "fleur-bleu",
+      "title": "Fleur Bleue",
+      "subtitle": "Tome 01",
+      "summary": "À la mort de ses parents, Fleur doit gérer seule le domaine familial. Elle est heureusement soutenue par Narcisse, avec qui elle entretient une relation épistolaire. De leur amitié profonde naît une jolie romance. Mais petit à petit, Fleur commence à douter de lui... ou d'elle-même.Jeune héritière convoitée, Fleur attire de nombreux prétendants, qui disparaissent tous mystérieusement.Comment relier ces deux récits ? Que cache la clé qu'elle garde autour du cou et que signifient les papillons qui gravitent sans cesse autour d'elle ?En revisitant le conte de La Barbe Bleue, Justine Cunha et Alexandre Arlène proposent un récit fort et moderne. Fleur Bleue dénonce les techniques d'emprise et de manipulation dans le couple et interroge sur le déterminisme social. En proposant une fin alternative, les auteurs choisissent de ne pas porter de jugement, restent impartiaux et laissent au lecteur le soin de pardonner, ou pas.",
+      "link": null,
+      "order": 4,
+      "image": "images/fleur-bleu-9fe44e2494.jpg"
+    },
+    {
+      "id": "the-regalia-of-the-underdog",
+      "title": "The Regalia of the Underdog",
+      "subtitle": "Tome 01",
+      "summary": "Richesse. Pouvoir. Talents. Tarte est né avec tout. Son objectif : le Test de Sélection du Roi, le Tessère, qui décide qui au monde sera l’unique élu. Mais le jour de la fin de leur scolarité, Figo, le fils d’un forgeron, le provoque en duel ! Il ne s’agit pourtant que d’un “roturier” aux yeux de Tarte. Pour le garçon pourri par la vie, voici venue l’heure du retour de bâton.",
+      "link": null,
+      "order": 5,
+      "image": null
+    }
+  ]
+}
