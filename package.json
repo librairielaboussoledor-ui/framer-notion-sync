@@ -3,6 +3,7 @@
     "private": true,
     "type": "module",
     "dependencies": {
-        "framer-api": "latest"
+        "framer-api": "latest",
+        "sharp": "latest"
     }
 }
