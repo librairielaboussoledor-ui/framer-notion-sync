@@ -5,7 +5,7 @@
       "title": "La Sixième Faction",
       "subtitle": "Tome 01",
       "summary": "Beatrice Prior a 16 ans et doit choisir sa faction. Dans une autre vie, un autre monde, elle aurait peut-être osé quitter sa famille Altruiste pour rejoindre les Audacieux.Mais pendant la cérémonie, un événement dramatique fait tout voler en éclats. Rien ne sera plus jamais comme avant.La décision qu'elle prend alors la plonge au cœur d'une rébellion dont elle ne soupçonnait pas l'existence ; sur la route d'un garçon aussi mystérieux que son nom, Quatre, qui cache autant de secrets qu'elle.Doit-elle lui faire confiance ? Chaque choix de Tris peut faire basculer son futur... et celui de la société tout entière.",
-      "link": null,
+      "link": "https://www.amazon.fr/Sixi%C3%A8me-Faction-nouvelle-Divergente-Fran%C3%A7aise/dp/2095078683/ref=sr_1_1?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1PUUUBJOD9S0K&dib=eyJ2IjoiMSJ9.IZH_GmrCI2svciFw-dNqIGlSPUPCP2GSINgy4FGXfjXoJneNJehDAVrx_EMd0vGxe5Zcn15TB03E6TNyXZB854mp0Cygfre5phMeMwsah0I.Q8auk5IYHAaYuHEhUMrSBsXW1yu5bmsKEw7ADaJPG6w&dib_tag=se&keywords=la%2Bsixieme%2Bfaction&qid=1795994565&s=books&sprefix=la%2Bsixieme%2Bfaction%2Cstripbooks%2C131&sr=1-1&th=1",
       "order": 1,
       "image": "images/la-sixieme-faction-3e9d57bf46.jpg"
     },
@@ -37,13 +37,22 @@
       "image": "images/fleur-bleu-9fe44e2494.jpg"
     },
     {
-      "id": "the-regalia-of-the-underdog",
+      "id": "regalia-underdog",
       "title": "The Regalia of the Underdog",
       "subtitle": "Tome 01",
       "summary": "Richesse. Pouvoir. Talents. Tarte est né avec tout. Son objectif : le Test de Sélection du Roi, le Tessère, qui décide qui au monde sera l’unique élu. Mais le jour de la fin de leur scolarité, Figo, le fils d’un forgeron, le provoque en duel ! Il ne s’agit pourtant que d’un “roturier” aux yeux de Tarte. Pour le garçon pourri par la vie, voici venue l’heure du retour de bâton.",
       "link": null,
       "order": 5,
-      "image": null
+      "image": "images/regalia-underdog-5cc9ae142f.jpg"
+    },
+    {
+      "id": "nirvana",
+      "title": "Nirvana",
+      "subtitle": "The Royal Thorn Tome 04",
+      "summary": "À Oxford, le pouvoir ne se transmet pas, il se gagne.\nDepuis trois ans, Sienna et Edward président leurs sociétés secrètes respectives. Entre eux comme entre les Hirondelles Noires et Les Épines Royales, tout n’a jamais été que stratégie, contrôle et rivalité.\nJusqu’à ce que le Lex Primatus vienne bouleverser cet équilibre fragile. Règle ancienne, elle départage et donne la primauté à l’une des deux entités à travers cinq épreuves. Edward et Sienna sont prêts à tout pour offrir la victoire aux leurs. Mais après tant d’années à s’affronter, la frontière entre rivalité et désir s’efface…\nDans cette proximité qu’ils n’avaient pas anticipée, s’installe une tension troublante mais impossible à ignorer. Surtout lorsqu’une vérité capable de détruire bien plus que leurs ambitions et leurs sentiments refait surface. Parce que certains héritages ne se choisissent pas, ils devront peut-être en payer le prix ensemble…",
+      "link": "https://www.amazon.fr/Nirvana-Royal-Thorn-Broch%C3%A9-Jaspage/dp/B0H6LV9WR2/ref=asc_df_B0H6LV9WR2?mcid=9a63d847ebd136ce8d03b77abf33950d&tag=googshopfr-21&linkCode=df0&hvadid=806228064153&hvpos=&hvnetw=g&hvrand=5192592549837936955&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9108874&hvtargid=pla-2491235277835&hvcampaign=23781856042&hvocijid=5192592549837936955-B0H6LV9WR2-&hvexpln=0&th=1",
+      "order": 6,
+      "image": "images/nirvana-19b67ce05a.jpg"
     }
   ]
 }
