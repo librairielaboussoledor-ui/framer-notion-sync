@@ -17,12 +17,16 @@ jobs:
         if: github.event_name == 'workflow_dispatch' || (github.event.schedule == '*/15 * * * *' && vars.AUTO_SYNC == 'true')
         runs-on: ubuntu-latest
         concurrency: framer-sync
+        permissions:
+            contents: write
         steps:
             - uses: actions/checkout@v4
             - uses: actions/setup-node@v4
               with:
                   node-version: 22
             - run: npm install
+
+            # 1. Événements : Notion -> CMS Framer (puis publication si changement)
             - run: node sync.mjs
               env:
                   NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
@@ -30,6 +34,23 @@ jobs:
                   FRAMER_API_KEY: ${{ secrets.FRAMER_API_KEY }}
                   FRAMER_PROJECT_URL: ${{ secrets.FRAMER_PROJECT_URL }}
                   DRY_RUN: ${{ inputs.dry_run == true && 'true' || 'false' }}
+
+            # 2. Livres : Notion -> fichiers docs/books.json et docs/images (lus par le carrousel)
+            - name: Synchroniser les livres
+              if: ${{ !cancelled() }}
+              run: node sync-books.mjs
+              env:
+                  NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+                  BOOKS_DATABASE_ID: ${{ secrets.BOOKS_DATABASE_ID }}
+                  DRY_RUN: ${{ inputs.dry_run == true && 'true' || 'false' }}
+
+            - name: Enregistrer les livres dans le dépôt
+              if: ${{ !cancelled() && inputs.dry_run != true }}
+              run: |
+                  git config user.name "github-actions"
+                  git config user.email "github-actions@users.noreply.github.com"
+                  git add docs
+                  git diff --cached --quiet || (git commit -m "Mise à jour des livres" && git push)
 
     keepalive:
         # Évite que GitHub désactive les tâches planifiées d'un dépôt public inactif.
