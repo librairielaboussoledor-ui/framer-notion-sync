@@ -14,7 +14,7 @@ on:
 jobs:
     sync:
         # Les exécutions automatiques ne démarrent que quand la variable AUTO_SYNC vaut "true".
-        if: github.event_name == 'workflow_dispatch' || (github.event.schedule == '*/15 * * * *' && vars.AUTO_SYNC == 'false')
+        if: github.event_name == 'workflow_dispatch' || (github.event.schedule == '*/15 * * * *' && vars.AUTO_SYNC == 'true')
         runs-on: ubuntu-latest
         concurrency: framer-sync
         permissions:
